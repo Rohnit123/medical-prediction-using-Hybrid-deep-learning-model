@@ -1,0 +1,9 @@
+tensorflow
+numpy
+pandas
+matplotlib
+streamlit
+pillow
+scikit-learn
+joblib
+xgboost
